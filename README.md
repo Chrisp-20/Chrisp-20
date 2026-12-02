@@ -34,23 +34,23 @@ and continuously improving my skills.
 
 <p align="center">
   <a href="https://github.com/Chrisp-20/Cryotix">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Chrisp-20&repo=Cryotix&theme=transparent&hide_border=true&title_color=58A6FF"/>
+    <b>❄️ Cryotix</b>
   </a>
+  ·
   <a href="https://github.com/Chrisp-20/ProyectoWeb">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Chrisp-20&repo=ProyectoWeb&theme=transparent&hide_border=true&title_color=58A6FF"/>
+    <b>🌐 ProyectoWeb</b>
   </a>
 </p>
 
 <p align="center">
   <a href="https://github.com/Chrisp-20/Torneo_Komikan_Concurrente">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Chrisp-20&repo=Torneo_Komikan_Concurrente&theme=transparent&hide_border=true&title_color=58A6FF"/>
+    <b>💻 Torneo Komikan</b>
   </a>
+  ·
   <a href="https://github.com/Chrisp-20/Chrisp-20.github.io">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Chrisp-20&repo=Chrisp-20.github.io&theme=transparent&hide_border=true&title_color=58A6FF"/>
+    <b>🖥️ Personal Website</b>
   </a>
 </p>
-
----
 
 ### GitHub Analytics
 
