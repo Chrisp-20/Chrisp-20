@@ -2,12 +2,12 @@
 
 <p align="center">
   <b>Desarrollador de software</b><br/>
-  Estudiante de Ingeniería Civil en Informática y Telecomunicaciones en la Universidad Diego Portales 🇨🇱
+  Estudiante de Ingeniería Civil en Informática y Telecomunicaciones en la Universidad Diego Portales
 </p>
 
 <p align="center">
   <a href="https://chrisp-20.github.io">
-    <img src="https://img.shields.io/badge/Portafolio-2563eb?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portafolio"/>
+    <img src="https://img.shields.io/badge/Portafolio-2563eb?style=for-the-badge&logo=github&logoColor=white" alt="Portafolio"/>
   </a>
 </p>
 
